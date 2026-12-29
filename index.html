@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pricing Plans | Somnath Jana</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="somnath-pricing-section">
+        <h2 class="somnath-pricing-title">Simple plans for every website</h2>
+        <p class="somnath-pricing-intro">
+          Pay monthly, or pay yearly and save about 20%.
+        </p>
+        <div
+          class="somnath-pricing-toggle"
+          role="group"
+          aria-label="Billing cycle"
+        >
+          <button
+            class="somnath-pricing-period somnath-pricing-active"
+            type="button"
+            data-period="monthly"
+            aria-pressed="true"
+          >
+            Monthly
+          </button>
+          <button
+            class="somnath-pricing-period"
+            type="button"
+            data-period="yearly"
+            aria-pressed="false"
+          >
+            Yearly
+          </button>
+        </div>
+        <div class="somnath-pricing-grid">
+          <article class="somnath-pricing-card">
+            <h3 class="somnath-pricing-name">Starter</h3>
+            <p class="somnath-pricing-note">For students and personal sites</p>
+            <p class="somnath-pricing-amount">
+              &#8377;<span
+                class="somnath-pricing-price"
+                data-monthly="199"
+                data-yearly="1910"
+                >199</span
+              >
+              <span class="somnath-pricing-unit">per month</span>
+            </p>
+            <ul class="somnath-pricing-features">
+              <li>1 website</li>
+              <li>5 GB storage</li>
+              <li>Free SSL certificate</li>
+              <li>Basic analytics</li>
+              <li>Email support</li>
+            </ul>
+            <button
+              class="somnath-pricing-button"
+              type="button"
+              data-plan="Starter"
+            >
+              Choose Starter
+            </button>
+          </article>
+          <article class="somnath-pricing-card somnath-pricing-popular">
+            <p class="somnath-pricing-ribbon">Popular</p>
+            <h3 class="somnath-pricing-name">Pro</h3>
+            <p class="somnath-pricing-note">For freelancers with client work</p>
+            <p class="somnath-pricing-amount">
+              &#8377;<span
+                class="somnath-pricing-price"
+                data-monthly="599"
+                data-yearly="5750"
+                >599</span
+              >
+              <span class="somnath-pricing-unit">per month</span>
+            </p>
+            <ul class="somnath-pricing-features">
+              <li>10 websites</li>
+              <li>50 GB storage</li>
+              <li>Custom domains</li>
+              <li>Advanced analytics</li>
+              <li>Priority email support</li>
+            </ul>
+            <button
+              class="somnath-pricing-button"
+              type="button"
+              data-plan="Pro"
+            >
+              Choose Pro
+            </button>
+          </article>
+          <article class="somnath-pricing-card">
+            <p class="somnath-pricing-ribbon">Best Value</p>
+            <h3 class="somnath-pricing-name">Team</h3>
+            <p class="somnath-pricing-note">For small teams and agencies</p>
+            <p class="somnath-pricing-amount">
+              &#8377;<span
+                class="somnath-pricing-price"
+                data-monthly="1299"
+                data-yearly="12470"
+                >1299</span
+              >
+              <span class="somnath-pricing-unit">per month</span>
+            </p>
+            <ul class="somnath-pricing-features">
+              <li>Unlimited websites</li>
+              <li>200 GB storage</li>
+              <li>10 team members</li>
+              <li>Daily backups</li>
+              <li>Chat and email support</li>
+            </ul>
+            <button
+              class="somnath-pricing-button"
+              type="button"
+              data-plan="Team"
+            >
+              Choose Team
+            </button>
+          </article>
+        </div>
+        <p class="somnath-pricing-message" aria-live="polite"></p>
+      </section>
+    </main>
+  </body>
+</html>
